@@ -38,7 +38,6 @@
   <li><strong>Matches and opponents:</strong> scores, opponent names, notes, dates, court details and match statistics you enter. They are stored only on your own phone and watch, with or without an account.</li>
   <li><strong>Health data (Apple HealthKit):</strong> during a match the watch app records a tennis workout and reads your heart rate and active/basal energy to show a summary of each match. The workout is saved to Apple Health on your device. Health data is never used for advertising, never shared with third parties and never leaves your devices through the app.</li>
   <li><strong>Health data on Wear OS and Android:</strong> during a match the Wear OS app uses Health Services to record a tennis exercise and read your heart rate and calories, with the body sensor permission you grant. If you turn on <em>Save to Health Connect</em> in the phone app, each match is written to Health Connect on your phone as a tennis exercise session with its heart rate and calories. The app only writes to Health Connect; it does not read any data from it. The same rules apply: no advertising, no sharing with third parties, and the data does not leave your devices through the app.</li>
-  <li><strong>Game Point:</strong> the in-app game runs entirely on your device and uses your own match records to build opponents. Nothing is sent anywhere.</li>
   <li><strong>Technical logs:</strong> the app keeps a small technical log on your devices to help fix problems. It may include opponent names and match events.</li>
 </ul>
 <p>Your Apple Watch sends finished matches and its technical log to your own iPhone using Apple's WatchConnectivity. On Android, your Wear OS watch and your phone exchange finished matches, your opponent list and the watch's technical log using Google's Wearable Data Layer, which connects only your own paired devices.</p>
@@ -48,7 +47,7 @@
 <table>
   <tr><th>Data</th><th>Why</th></tr>
   <tr><td>Your Apple or Google account ID, sign-in method and email address (with Apple this may be a private relay address)</td><td>So you can sign in</td></tr>
-  <tr><td>Name, username, country, city/province and district, optional profile photo, and who can find you (<em>Everyone</em> or <em>Link or QR only</em>)</td><td>So friends and players near you can find and recognize you</td></tr>
+  <tr><td>Name, username, country, city/province and district, optional playing level (the one you choose yourself), optional profile photo, and who can find you (<em>Everyone</em> or <em>Link or QR only</em>)</td><td>So friends and players near you can find and recognize you</td></tr>
   <tr><td>Your friends list and friend requests</td><td>For the friends feature</td></tr>
   <tr><td>Match invitations between you and a friend: date, time, court and venue, and whether they were accepted</td><td>To send the invitation and remind both players; deleted shortly after the match</td></tr>
   <tr><td>Scores of matches you record against an opponent linked to a friend: set scores, date and time, indoor or outdoor, and court surface. No heart rate, calories or other health data</td><td>So the match can also appear in your friend's app if they confirm it; deleted as soon as they confirm or delete it</td></tr>
@@ -58,7 +57,7 @@
 <p>We do <strong>not</strong> collect your GPS location, contacts or photo library (apart from a photo you choose for your profile). The city and district are what you pick from a list. For security, our service providers may briefly keep technical logs such as IP addresses.</p>
 
 <h3>Who can see your profile</h3>
-<p>Other signed-in users can see your name, username, city/district and profile photo. If you choose <em>Everyone</em>, players in the same province can see you in <em>Players near you</em> and anyone can find you by your username. If you choose <em>Link or QR only</em>, you are not listed and cannot be found by username. Your friends list, invitations, blocks and reports are visible only to the people involved. Your matches and statistics are never visible to anyone.</p>
+<p>Other signed-in users can see your name, username, city/district, playing level and profile photo. If you choose <em>Everyone</em>, players in the same province can see you in <em>Players near you</em> and anyone can find you by your username. If you choose <em>Link or QR only</em>, you are not listed and cannot be found by username. Your friends list, invitations, blocks and reports are visible only to the people involved. Your matches and statistics are never visible to anyone.</p>
 
 <h3>Blocking and reporting</h3>
 <p>You can block or report any user from the ••• menu next to their name. When you block someone, your friendship, pending requests and invitations between you are deleted, and they can no longer find you or send you requests or invitations; they are not notified. Reports go to the Tennisdata team; the reported person does not see who reported them. We review reports as soon as possible and may remove accounts that break the rules. Reports are kept for up to 12 months.</p>
@@ -72,7 +71,7 @@
 <p>These providers process data only on our behalf. This means your data is transferred outside Türkiye, in line with Article 9 of the Turkish Personal Data Protection Law (KVKK) and, for users in the EU, the GDPR. We do not sell or share your data with anyone else and do not use it for advertising.</p>
 
 <h2>5. How long we keep it, and deleting your account</h2>
-<p>We keep your account data while your account exists. You can delete your account at any time in the app (<em>Settings › Tennisdata Social › Delete my account</em>). Your profile, username, friendships, requests, invitations, notification tokens and blocks are deleted immediately; copies in our providers' backups and logs are removed within 30 days. Reports kept for safety are deleted within 12 months. Matches on your phone are not affected; you can keep using the app without an account.</p>
+<p>We keep your account data while your account exists. You can delete your account at any time in the app (<em>Social › Account and privacy › Delete my account</em>). Your profile, username, friendships, requests, invitations, notification tokens and blocks are deleted immediately; copies in our providers' backups and logs are removed within 30 days. Reports kept for safety are deleted within 12 months. Matches on your phone are not affected; you can keep using the app without an account.</p>
 
 <h2>6. Your rights</h2>
 <p>Under KVKK Article 11 and, in the EU, the GDPR, you can ask whether we process your data, get a copy, have it corrected or deleted, object to processing, and seek compensation. Email <a href="mailto:tennisdata.support@gmail.com">tennisdata.support@gmail.com</a>; we reply within 30 days.</p>
@@ -115,7 +114,6 @@
   <li><strong>Maçlar ve rakipler:</strong> Girdiğin skorlar, rakip adları, notlar, tarihler, kort bilgileri ve maç istatistikleri. Hesabın olsa da olmasa da yalnızca kendi telefonunda ve saatinde saklanır.</li>
   <li><strong>Sağlık verisi (Apple HealthKit):</strong> Maç sırasında saat uygulaması bir tenis antrenmanı kaydeder ve her maçın özetini göstermek için nabzını ve aktif/bazal enerjini okur. Antrenman cihazındaki Apple Sağlık'a kaydedilir. Sağlık verisi hiçbir zaman reklam için kullanılmaz, üçüncü taraflarla paylaşılmaz ve uygulama aracılığıyla cihazlarından çıkmaz.</li>
   <li><strong>Wear OS ve Android'de sağlık verisi:</strong> Maç sırasında Wear OS uygulaması, verdiğin vücut sensörü izniyle Health Services üzerinden bir tenis antrenmanı kaydeder; nabzını ve kalorini okur. Telefon uygulamasında <em>Health Connect'e kaydet</em> seçeneğini açarsan her maç, nabız ve kalorisiyle birlikte telefonundaki Health Connect'e tenis antrenmanı olarak yazılır. Uygulama Health Connect'e yalnızca yazar, oradan hiçbir veri okumaz. Aynı kurallar geçerlidir: reklam yok, üçüncü taraflarla paylaşım yok ve veriler uygulama aracılığıyla cihazlarından çıkmaz.</li>
-  <li><strong>Game Point:</strong> Uygulamadaki oyun tamamen cihazında çalışır ve rakipleri kendi maç kayıtlarından oluşturur. Hiçbir yere veri gönderilmez.</li>
   <li><strong>Teknik günlükler:</strong> Uygulama, sorunları çözmeye yardımcı olmak için cihazlarında küçük bir teknik günlük tutar. Bu günlükte rakip adları ve maç olayları bulunabilir.</li>
 </ul>
 <p>Apple Watch'un, biten maçları ve teknik günlüğünü Apple'ın WatchConnectivity altyapısıyla yalnızca kendi iPhone'una gönderir. Android'de Wear OS saatin ve telefonun; biten maçları, rakip listeni ve saatin teknik günlüğünü, yalnızca kendi eşleştirilmiş cihazlarını birbirine bağlayan Google Wearable Data Layer ile paylaşır.</p>
@@ -125,7 +123,7 @@
 <table>
   <tr><th>Veri</th><th>Neden</th></tr>
   <tr><td>Apple veya Google hesap kimliğin, giriş yöntemin ve e-posta adresin (Apple'da gizli yönlendirme adresi olabilir)</td><td>Giriş yapabilmen için</td></tr>
-  <tr><td>Ad, kullanıcı adı, ülke, il/şehir ve ilçe, isteğe bağlı profil fotoğrafı ve seni kimlerin bulabileceği (<em>Herkes</em> ya da <em>Link ya da QR</em>)</td><td>Arkadaşlarının ve yakınındaki oyuncuların seni bulup tanıyabilmesi için</td></tr>
+  <tr><td>Ad, kullanıcı adı, ülke, il/şehir ve ilçe, isteğe bağlı oyun seviyesi (kendi seçtiğin), isteğe bağlı profil fotoğrafı ve seni kimlerin bulabileceği (<em>Herkes</em> ya da <em>Link ya da QR</em>)</td><td>Arkadaşlarının ve yakınındaki oyuncuların seni bulup tanıyabilmesi için</td></tr>
   <tr><td>Arkadaş listen ve arkadaşlık istekleri</td><td>Arkadaşlık özelliği için</td></tr>
   <tr><td>Arkadaşınla aranızdaki maç davetleri: tarih, saat, kort, yer ve kabul durumu</td><td>Daveti iletmek ve iki tarafa da hatırlatmak için; maçtan kısa süre sonra silinir</td></tr>
   <tr><td>Arkadaşına bağlı bir rakiple kaydettiğin maçların skoru: set skorları, tarih ve saat, kapalı/açık kort ve zemin. Nabız, kalori ya da başka sağlık verisi gitmez</td><td>Arkadaşın onaylarsa maçın onun uygulamasında da görünmesi için; arkadaşın onaylar ya da silerse hemen silinir</td></tr>
@@ -135,7 +133,7 @@
 <p>GPS konumunu, rehberini ve fotoğraf arşivini (profil için seçtiğin fotoğraf hariç) <strong>toplamayız</strong>. İl ve ilçe, listeden senin seçtiğin bilgidir. Güvenlik amacıyla hizmet sağlayıcılarımız IP adresi gibi teknik kayıtları kısa süre tutabilir.</p>
 
 <h3>Profilini kimler görebilir</h3>
-<p>Giriş yapmış diğer kullanıcılar adını, kullanıcı adını, il/ilçeni ve profil fotoğrafını görebilir. <em>Herkes</em> seçeneğini seçersen aynı ildeki oyuncular seni <em>Yakınındaki oyuncular</em> listesinde görebilir ve herkes seni kullanıcı adınla bulabilir. <em>Link ya da QR</em> seçeneğini seçersen listede görünmezsin ve kullanıcı adınla bulunamazsın. Arkadaş listen, davetlerin, engellemelerin ve şikâyetlerin yalnızca ilgili kişilere görünür. Maçların ve istatistiklerin hiç kimseye görünmez.</p>
+<p>Giriş yapmış diğer kullanıcılar adını, kullanıcı adını, il/ilçeni, oyun seviyeni ve profil fotoğrafını görebilir. <em>Herkes</em> seçeneğini seçersen aynı ildeki oyuncular seni <em>Yakınındaki oyuncular</em> listesinde görebilir ve herkes seni kullanıcı adınla bulabilir. <em>Link ya da QR</em> seçeneğini seçersen listede görünmezsin ve kullanıcı adınla bulunamazsın. Arkadaş listen, davetlerin, engellemelerin ve şikâyetlerin yalnızca ilgili kişilere görünür. Maçların ve istatistiklerin hiç kimseye görünmez.</p>
 
 <h3>Engelleme ve şikâyet</h3>
 <p>Herhangi bir kullanıcıyı adının yanındaki ••• menüsünden engelleyebilir ya da şikâyet edebilirsin. Birini engellediğinde arkadaşlığınız, aranızdaki bekleyen istekler ve davetler silinir; o kişi seni bulamaz, sana istek ya da davet gönderemez ve engellendiği kendisine bildirilmez. Şikâyetler Tennisdata ekibine gider; şikâyet edilen kişi kimin şikâyet ettiğini görmez. Şikâyetleri en kısa sürede inceler, kurallara uymayan hesapları kaldırabiliriz. Şikâyetler en çok 12 ay saklanır.</p>
@@ -149,7 +147,7 @@
 <p>Bu sağlayıcılar verileri yalnızca bizim adımıza işler. Bu, verilerinin Türkiye dışına aktarılması anlamına gelir; aktarım KVKK'nın 9. maddesine ve AB'deki kullanıcılar için GDPR'a uygun olarak yapılır. Verilerini başka kimseyle paylaşmaz, satmaz ve reklam için kullanmayız.</p>
 
 <h2>5. Saklama süresi ve hesabını silme</h2>
-<p>Hesap verilerin, hesabın açık olduğu sürece saklanır. Hesabını istediğin an uygulamadan silebilirsin (<em>Ayarlar › Tennisdata Social › Hesabımı sil</em>). Profilin, kullanıcı adın, arkadaşlıkların, isteklerin, davetlerin, bildirim kimliklerin ve engellemelerin hemen silinir; sağlayıcılarımızın yedek ve kayıtlarındaki kopyalar 30 gün içinde kaldırılır. Güvenlik için tutulan şikâyetler en geç 12 ay içinde silinir. Telefonundaki maçların etkilenmez; uygulamayı hesapsız kullanmaya devam edebilirsin.</p>
+<p>Hesap verilerin, hesabın açık olduğu sürece saklanır. Hesabını istediğin an uygulamadan silebilirsin (<em>Social › Hesap ve gizlilik › Hesabımı sil</em>). Profilin, kullanıcı adın, arkadaşlıkların, isteklerin, davetlerin, bildirim kimliklerin ve engellemelerin hemen silinir; sağlayıcılarımızın yedek ve kayıtlarındaki kopyalar 30 gün içinde kaldırılır. Güvenlik için tutulan şikâyetler en geç 12 ay içinde silinir. Telefonundaki maçların etkilenmez; uygulamayı hesapsız kullanmaya devam edebilirsin.</p>
 
 <h2>6. Hakların</h2>
 <p>KVKK'nın 11. maddesi ve AB'deysen GDPR gereği verilerinin işlenip işlenmediğini öğrenme, bir kopyasını isteme, düzeltilmesini veya silinmesini isteme, işlemeye itiraz etme ve zararın giderilmesini isteme hakkın var. Taleplerini <a href="mailto:tennisdata.support@gmail.com">tennisdata.support@gmail.com</a> adresine yazabilirsin; en geç 30 gün içinde yanıt veririz.</p>
